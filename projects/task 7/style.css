@@ -1,0 +1,57 @@
+body{
+    background-color: aqua;
+    color: white;
+}
+
+input[type="text"],[type="email"],[type="password"],[type="submit"]{
+    display: block;
+    margin-bottom: 13px;
+    width: 100%;
+    border-radius: 4px;
+    padding: 3px;
+
+}
+input{
+    
+}
+form{
+    width: 350px;
+    border: 1px solid #ccd;
+    margin: auto;
+    margin-top: 80px;
+    padding: 15px 10px;
+    border-radius: 5px;
+    background-image: url(image/background.jpg);
+}
+input:focus{
+    outline: none;
+}
+input[type="submit"]{
+    background-color: lightgreen;
+    color: rgb(0, 0, 0);
+    border: #ccd;
+    padding: 4px;
+}
+input[type="checkbox"]{
+    margin-bottom: 5px
+}
+input[type="submit"]:hover{
+    background-color: green;
+    color: wheat;
+    box-shadow: 3px 4px 4px green;
+
+}
+p{
+    text-align: center;
+}
+a{
+    text-decoration: none;
+}
+label{
+    color:rgb(255, 255, 255);
+}
+legend{
+    border: 1px solid #ccd;
+    background-color: white;
+    color: black;
+}
